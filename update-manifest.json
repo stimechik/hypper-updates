@@ -3,17 +3,6 @@
     "releases":  [
                      {
                          "channel":  "public",
-                         "platform":  "android",
-                         "version":  "1.5.5",
-                         "latestBuild":  1794758638,
-                         "minimumBuild":  1794758638,
-                         "enabled":  true,
-                         "url":  "https://github.com/stimechik/hypper-updates/releases/download/public-android-1794758638/Hypper-android-1794758638.apk",
-                         "sha256":  "2ceb6c44e943213a4b9fb84642514ea675c0f4c3d7ecfe94f1ce56ac09413cd4",
-                         "bytes":  332558784
-                     },
-                     {
-                         "channel":  "public",
                          "platform":  "windows",
                          "version":  "1.6.0",
                          "latestBuild":  1796584022,
@@ -22,6 +11,17 @@
                          "url":  "https://github.com/stimechik/hypper-updates/releases/download/public-windows-1796584022/Hypper-windows-1796584022.zip",
                          "sha256":  "32ab96e6c8e6b353f5302ca596217eb4e23abb42fede6326250cd98c4f013829",
                          "bytes":  366987824
+                     },
+                     {
+                         "channel":  "public",
+                         "platform":  "android",
+                         "version":  "1.6.0",
+                         "latestBuild":  1796584823,
+                         "minimumBuild":  1796584823,
+                         "enabled":  true,
+                         "url":  "https://github.com/stimechik/hypper-updates/releases/download/public-android-1796584823/Hypper-android-1796584823.apk",
+                         "sha256":  "e167741503364839a68c4c5f0abdd827e1ab6aa9f57eb19c680f645bf84c5e28",
+                         "bytes":  328950487
                      }
                  ]
 }
